@@ -6,6 +6,6 @@
 **Judgement calls:** dedupe normalises the city first, so "Navi Mumbai" and "Mumbai" posts with the same company and title count as duplicates; "1-3 years" counts as fresher (min 1); posts with no parseable experience are excluded.
 **Verified:** `pytest -q` 17 passed; Docker image built and both endpoints worked locally on ports 8000 and 10000.
 **Known limits:** <<FILL: the deprecation warning's cause, e.g. "pytest shows one FastAPI deprecation warning (on_event); left as is">>. No frontend (backend track only).
-**Deploy:** <<FILL: "Live at <https://jobfeed-saksham.onrender.com/>, checked /health and /jobs">>
+**Deploy:** <<"Live at <https://jobfeed-saksham.onrender.com/>, checked /health and /jobs">>
 
 Free Render instance; an external monitor pings /health to keep it warm. First request after idle may still be slow.
