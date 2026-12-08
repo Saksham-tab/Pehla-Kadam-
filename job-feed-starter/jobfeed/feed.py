@@ -28,7 +28,7 @@ def dedupe(jobs):
     """Remove the same post listed twice (same company + title + city)."""
     seen, out = set(), []
     for j in jobs:
-        k = (j["company"], j["title"], j["city"])
+        k = (j["company"].strip().lower(), j["title"].strip().lower(), normalize_city(j["city"]).strip().lower())
         if k not in seen:
             seen.add(k)
             out.append(j)
